@@ -1,0 +1,23 @@
+# Data files — too large for GitHub (studentVle.csv is 433MB)
+# Download from: https://analyse.kmi.open.ac.uk/open-dataset#description
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# Jupyter
+.jupyter/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Helper scripts
+_apply_optimizations.py
